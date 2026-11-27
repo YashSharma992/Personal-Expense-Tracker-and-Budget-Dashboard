@@ -17,4 +17,4 @@ Updated during initial project build. Source files and deterministic outputs are
 | P18 viva | Questions included in final report | Interactive question-by-question practice happens in conversation |
 | P20 evaluation | Evidence checklist included | Review against actual installed project state |
 
-The workspace started without a Git repository. Two milestone commits now record the project definition and complete project implementation.
+The workspace started without a Git repository. Milestone commits record the project definition, implementation, and refreshed synthetic results.
