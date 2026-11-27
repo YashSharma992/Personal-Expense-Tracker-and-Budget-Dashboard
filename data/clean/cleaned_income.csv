@@ -1,0 +1,157 @@
+income_id,income_date,source,amount,income_type,raw_row_number,source_file
+I0001,2025-11-29,Employer,34216.63,Salary,2,income.csv
+I0002,2025-12-18,Employer,45025.76,Salary,3,income.csv
+I0003,2025-09-29,Employer,42186.82,Salary,4,income.csv
+I0004,2025-12-17,Freelance Client,8413.8,Freelance,5,income.csv
+I0005,2025-07-16,Employer,34428.52,Salary,6,income.csv
+I0006,2025-03-18,Employer,47480.89,Salary,7,income.csv
+I0007,2025-02-14,Employer,34524.04,Salary,8,income.csv
+I0008,2025-05-13,Freelance Client,3088.92,Freelance,9,income.csv
+I0009,2025-12-23,Employer,38245.42,Salary,10,income.csv
+I0010,2025-06-05,Employer,46935.44,Salary,11,income.csv
+I0011,2025-05-07,Employer,45088.27,Salary,12,income.csv
+I0012,2025-05-08,Freelance Client,9981.3,Freelance,13,income.csv
+I0013,2025-09-19,Employer,43288.78,Salary,14,income.csv
+I0014,2025-03-16,Employer,41655.55,Salary,15,income.csv
+I0015,2025-11-15,Employer,45884.62,Salary,16,income.csv
+I0016,2025-08-12,Freelance Client,6983.41,Freelance,17,income.csv
+I0017,2025-10-07,Employer,39361.84,Salary,18,income.csv
+I0018,2025-06-12,Employer,37524.26,Salary,19,income.csv
+I0019,2025-02-03,Employer,42787.67,Salary,20,income.csv
+I0020,2025-06-25,Freelance Client,7277.07,Freelance,21,income.csv
+I0021,2025-10-02,Employer,38743.54,Salary,22,income.csv
+I0022,2025-08-16,Employer,39268.79,Salary,23,income.csv
+I0023,2025-11-21,Employer,38560.29,Salary,24,income.csv
+I0024,2025-08-22,Freelance Client,10008.0,Freelance,25,income.csv
+I0025,2025-11-27,Employer,49882.8,Salary,26,income.csv
+I0026,2025-12-13,Employer,41029.04,Salary,27,income.csv
+I0027,2025-06-27,Employer,43066.93,Salary,28,income.csv
+I0028,2025-01-04,Freelance Client,7137.47,Freelance,29,income.csv
+I0029,2025-09-16,Employer,44379.26,Salary,30,income.csv
+I0030,2025-05-02,Employer,31720.28,Salary,31,income.csv
+I0031,2025-05-11,Employer,40486.26,Salary,32,income.csv
+I0032,2025-08-11,Freelance Client,5182.94,Freelance,33,income.csv
+I0033,2025-03-10,Employer,39921.46,Salary,34,income.csv
+I0034,2025-06-24,Employer,44443.77,Salary,35,income.csv
+I0035,2025-09-28,Employer,39423.87,Salary,36,income.csv
+I0036,2025-07-10,Freelance Client,6880.43,Freelance,37,income.csv
+I0037,2025-05-14,Employer,48276.32,Salary,38,income.csv
+I0038,2025-12-21,Employer,45457.89,Salary,39,income.csv
+I0039,2025-03-18,Employer,45637.79,Salary,40,income.csv
+I0040,2025-06-03,Freelance Client,9267.68,Freelance,41,income.csv
+I0041,2025-07-01,Employer,46668.84,Salary,42,income.csv
+I0042,2025-07-31,Employer,36513.64,Salary,43,income.csv
+I0043,2025-01-09,Employer,44246.94,Salary,44,income.csv
+I0044,2025-02-06,Freelance Client,2739.16,Freelance,45,income.csv
+I0045,2025-04-30,Employer,43147.86,Salary,46,income.csv
+I0046,2025-02-07,Employer,42529.83,Salary,47,income.csv
+I0047,2025-08-30,Employer,47765.96,Salary,48,income.csv
+I0048,2025-08-16,Freelance Client,8144.52,Freelance,49,income.csv
+I0049,2025-07-26,Employer,34215.59,Salary,50,income.csv
+I0050,2025-10-12,Employer,36451.71,Salary,51,income.csv
+I0051,2025-11-27,Employer,42521.07,Salary,52,income.csv
+I0052,2025-03-18,Freelance Client,3151.39,Freelance,53,income.csv
+I0053,2025-02-22,Employer,32699.85,Salary,54,income.csv
+I0054,2025-05-13,Employer,45835.5,Salary,55,income.csv
+I0055,2025-09-22,Employer,40682.36,Salary,56,income.csv
+I0056,2025-04-23,Freelance Client,8004.62,Freelance,57,income.csv
+I0057,2025-07-29,Employer,50233.25,Salary,58,income.csv
+I0058,2025-06-06,Employer,46699.88,Salary,59,income.csv
+I0059,2025-12-28,Employer,49095.64,Salary,60,income.csv
+I0060,2025-03-10,Freelance Client,8363.99,Freelance,61,income.csv
+I0061,2025-06-26,Employer,44973.73,Salary,62,income.csv
+I0062,2025-10-02,Employer,39764.98,Salary,63,income.csv
+I0063,2025-02-12,Employer,49097.05,Salary,64,income.csv
+I0064,2025-11-02,Freelance Client,7358.77,Freelance,65,income.csv
+I0065,2025-06-03,Employer,46799.86,Salary,66,income.csv
+I0066,2025-02-21,Employer,38065.52,Salary,67,income.csv
+I0067,2025-12-04,Employer,42510.53,Salary,68,income.csv
+I0068,2025-09-11,Freelance Client,6155.01,Freelance,69,income.csv
+I0069,2025-08-25,Employer,42699.19,Salary,70,income.csv
+I0070,2025-10-12,Employer,46697.53,Salary,71,income.csv
+I0071,2025-09-04,Employer,40095.06,Salary,72,income.csv
+I0072,2025-05-02,Freelance Client,7265.22,Freelance,73,income.csv
+I0073,2025-05-05,Employer,45489.55,Salary,74,income.csv
+I0074,2025-11-12,Employer,43132.49,Salary,75,income.csv
+I0075,2025-01-03,Employer,47358.42,Salary,76,income.csv
+I0076,2025-11-15,Freelance Client,3131.7,Freelance,77,income.csv
+I0077,2025-11-18,Employer,42259.05,Salary,78,income.csv
+I0078,2025-10-21,Employer,40717.71,Salary,79,income.csv
+I0079,2025-05-31,Employer,43130.38,Salary,80,income.csv
+I0080,2025-10-07,Freelance Client,8158.58,Freelance,81,income.csv
+I0081,2025-03-16,Employer,33629.49,Salary,82,income.csv
+I0082,2025-01-25,Employer,45916.12,Salary,83,income.csv
+I0083,2025-10-01,Employer,40385.45,Salary,84,income.csv
+I0084,2025-08-07,Freelance Client,4360.97,Freelance,85,income.csv
+I0085,2025-07-06,Employer,38214.52,Salary,86,income.csv
+I0086,2025-10-05,Employer,39394.42,Salary,87,income.csv
+I0087,2025-06-24,Employer,40529.33,Salary,88,income.csv
+I0088,2025-01-27,Freelance Client,3994.28,Freelance,89,income.csv
+I0089,2025-01-28,Employer,39080.12,Salary,90,income.csv
+I0090,2025-09-22,Employer,36907.73,Salary,91,income.csv
+I0091,2025-11-28,Employer,38449.13,Salary,92,income.csv
+I0092,2025-05-07,Freelance Client,5041.85,Freelance,93,income.csv
+I0093,2025-04-05,Employer,32919.55,Salary,94,income.csv
+I0094,2025-01-18,Employer,34009.7,Salary,95,income.csv
+I0095,2025-02-05,Employer,35972.27,Salary,96,income.csv
+I0096,2025-04-06,Freelance Client,6651.21,Freelance,97,income.csv
+I0097,2025-09-30,Employer,43757.64,Salary,98,income.csv
+I0098,2025-08-04,Employer,34862.06,Salary,99,income.csv
+I0099,2025-01-27,Employer,47613.2,Salary,100,income.csv
+I0100,2025-03-19,Freelance Client,6634.48,Freelance,101,income.csv
+I0101,2025-03-08,Employer,43190.66,Salary,102,income.csv
+I0102,2025-11-08,Employer,36716.74,Salary,103,income.csv
+I0103,2025-05-30,Employer,39440.37,Salary,104,income.csv
+I0104,2025-10-19,Freelance Client,9131.55,Freelance,105,income.csv
+I0105,2025-01-17,Employer,35851.69,Salary,106,income.csv
+I0106,2025-05-17,Employer,35987.27,Salary,107,income.csv
+I0107,2025-01-14,Employer,36322.91,Salary,108,income.csv
+I0108,2025-08-28,Freelance Client,5376.9,Freelance,109,income.csv
+I0109,2025-11-05,Employer,42395.17,Salary,110,income.csv
+I0110,2025-12-23,Employer,45482.05,Salary,111,income.csv
+I0111,2025-02-25,Employer,36480.16,Salary,112,income.csv
+I0112,2025-10-20,Freelance Client,6741.15,Freelance,113,income.csv
+I0113,2025-10-04,Employer,43739.55,Salary,114,income.csv
+I0114,2025-05-12,Employer,32734.69,Salary,115,income.csv
+I0115,2025-07-26,Employer,49421.69,Salary,116,income.csv
+I0116,2025-06-08,Freelance Client,5321.01,Freelance,117,income.csv
+I0117,2025-09-14,Employer,46628.57,Salary,118,income.csv
+I0118,2025-09-14,Employer,37854.89,Salary,119,income.csv
+I0119,2025-08-08,Employer,45516.7,Salary,120,income.csv
+I0120,2025-07-12,Freelance Client,7513.06,Freelance,121,income.csv
+I0121,2025-04-17,Employer,51288.75,Salary,122,income.csv
+I0122,2025-08-13,Employer,44103.73,Salary,123,income.csv
+I0123,2025-08-20,Employer,39735.47,Salary,124,income.csv
+I0124,2025-05-09,Freelance Client,6999.04,Freelance,125,income.csv
+I0125,2025-05-22,Employer,41011.35,Salary,126,income.csv
+I0126,2025-09-03,Employer,43575.7,Salary,127,income.csv
+I0127,2025-09-15,Employer,47413.0,Salary,128,income.csv
+I0128,2025-11-12,Freelance Client,4565.98,Freelance,129,income.csv
+I0129,2025-09-09,Employer,43504.09,Salary,130,income.csv
+I0130,2025-02-24,Employer,41729.05,Salary,131,income.csv
+I0131,2025-07-10,Employer,35197.38,Salary,132,income.csv
+I0132,2025-01-04,Freelance Client,2352.88,Freelance,133,income.csv
+I0133,2025-10-15,Employer,39162.27,Salary,134,income.csv
+I0134,2025-05-17,Employer,47401.89,Salary,135,income.csv
+I0135,2025-04-28,Employer,47442.95,Salary,136,income.csv
+I0136,2025-06-14,Freelance Client,8595.65,Freelance,137,income.csv
+I0137,2025-12-28,Employer,44984.62,Salary,138,income.csv
+I0138,2025-04-08,Employer,42302.87,Salary,139,income.csv
+I0139,2025-04-03,Employer,39126.28,Salary,140,income.csv
+I0140,2025-06-28,Freelance Client,4554.51,Freelance,141,income.csv
+I0141,2025-08-11,Employer,50142.02,Salary,142,income.csv
+I0142,2025-02-07,Employer,37301.96,Salary,143,income.csv
+I0143,2025-05-22,Employer,49495.14,Salary,144,income.csv
+I0144,2025-01-13,Freelance Client,9321.3,Freelance,145,income.csv
+I0145,2025-08-31,Employer,52914.31,Salary,146,income.csv
+I0146,2025-02-21,Employer,42342.39,Salary,147,income.csv
+I0147,2025-01-10,Employer,45828.24,Salary,148,income.csv
+I0148,2025-11-01,Freelance Client,7131.57,Freelance,149,income.csv
+I0149,2025-10-10,Employer,34120.71,Salary,150,income.csv
+I0150,2025-08-14,Employer,45845.44,Salary,151,income.csv
+I0151,2025-01-01,Employer,39636.41,Salary,152,income.csv
+I0152,2025-04-06,Freelance Client,7364.81,Freelance,153,income.csv
+I0153,2025-10-17,Employer,42231.42,Salary,154,income.csv
+I0154,2025-12-17,Employer,36605.12,Salary,155,income.csv
+I0155,2025-05-10,Employer,42028.67,Salary,156,income.csv
+I0156,2025-12-11,Freelance Client,1597.31,Freelance,157,income.csv

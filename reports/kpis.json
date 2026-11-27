@@ -1,0 +1,32 @@
+{
+  "currency": "INR",
+  "total_income": 5146850.33,
+  "total_gross_expenses": 817586.83,
+  "total_refunds": 14219.81,
+  "total_net_expenses": 803367.02,
+  "net_savings": 4343483.31,
+  "average_monthly_expenses": 66947.25,
+  "highest_spending_category": "Rent",
+  "budget_utilisation_percentage": 121.51,
+  "remaining_budget": -141933.41,
+  "budget_breach_count": 12,
+  "month_over_month_expense_growth_pct": {
+    "2025-01": null,
+    "2025-02": -41.46,
+    "2025-03": -6.17,
+    "2025-04": 126.48,
+    "2025-05": 36.67,
+    "2025-06": -53.9,
+    "2025-07": -2.14,
+    "2025-08": 95.09,
+    "2025-09": -32.22,
+    "2025-10": 25.95,
+    "2025-11": -19.72,
+    "2025-12": 21.37
+  },
+  "uncategorised_transaction_count": 4,
+  "valid_expense_rows": 1043,
+  "valid_income_rows": 156,
+  "synthetic_period_start": "2025-01-02",
+  "synthetic_period_end": "2025-12-31"
+}

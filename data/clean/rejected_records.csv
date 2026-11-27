@@ -1,0 +1,9 @@
+source_file,raw_row_number,record_id,rejection_reason,raw_record
+expenses.csv,1045,E_BAD_MISSING_DESC,missing_description,2025-05-10 |  | Daily Mart | 120 | Expense | Groceries | UPI | TEST_ERROR: missing description
+expenses.csv,1046,E_BAD_AMOUNT,invalid_amount,2025-05-11 | invalid amount test | Care Pharmacy | -75 | Expense | Healthcare | Cash | TEST_ERROR: negative amount
+expenses.csv,1047,E_BAD_DATE,invalid_date,not-a-date | invalid date test | City Metro | 30 | Expense | Transportation | UPI | TEST_ERROR: invalid date
+expenses.csv,1048,E_BAD_MISSING_AMOUNT,invalid_amount,2025-05-12 | missing amount test | Cafe Metro |  | Expense | Food | Cash | TEST_ERROR: missing amount
+expenses.csv,1049,E_BAD_TYPE,unsupported_transaction_type,2025-05-13 | unknown transaction type | Local Services | 40 | Transfer | Other | Cash | TEST_ERROR: unsupported transaction type
+expenses.csv,1050,E00010,duplicate_transaction_id,2025-03-11 | monthly electricity bill - Internet Provider | Internet Provider | 218.56 | Expense | Utilities | UPI | TEST_ERROR: intentional duplicate transaction_id E00010
+income.csv,158,I_BAD_DATE,invalid_date,2025-14-02 | TEST_ERROR | 100.0 | Gift
+income.csv,159,I_BAD_AMOUNT,invalid_amount,2025-06-14 | TEST_ERROR | -10.0 | Gift

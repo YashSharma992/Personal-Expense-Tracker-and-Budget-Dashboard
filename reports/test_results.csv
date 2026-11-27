@@ -1,0 +1,11 @@
+test_case,expected_result,actual_result,status
+test_pipeline.PipelineTests.test_budget_breach,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_category_or_flag,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_date_handling,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_dimension_mapping,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_monthly_reconciliation,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_no_duplicate_transaction_ids,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_python_oracle_tolerance,External dependency available,SKIP: Oracle credentials are not configured
+test_pipeline.PipelineTests.test_refund_calculation,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_required_fields,Assertions satisfied,PASS
+test_pipeline.PipelineTests.test_valid_amount,Assertions satisfied,PASS
