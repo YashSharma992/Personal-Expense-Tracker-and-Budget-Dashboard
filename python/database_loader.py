@@ -42,7 +42,8 @@ def load():
         conn.commit()
         cur.execute("SELECT COUNT(*) FROM fact_expenses"); ec=cur.fetchone()[0]
         cur.execute("SELECT COUNT(*) FROM fact_income"); ic=cur.fetchone()[0]
-        if ec!=len(e) or ic!=len(i): raise RuntimeError(f"Count reconciliation failed: expense {ec}/{len(e)}, income {ic}/{len(i)}")
+        cur.execute("SELECT COUNT(*) FROM dim_budget"); bc=cur.fetchone()[0]
+        if ec!=len(e) or ic!=len(i) or bc!=len(b): raise RuntimeError(f"Count reconciliation failed: expenses {ec}/{len(e)}, income {ic}/{len(i)}, budgets {bc}/{len(b)}")
         # Export reproducible query evidence after successful load.
         queries={
           "sql_monthly_expenses":"SELECT * FROM vw_monthly_expenses ORDER BY calendar_year,calendar_month",
@@ -61,4 +62,8 @@ def load():
             writer=csv.writer(fp); writer.writerow(headers); writer.writerows(cur.fetchall())
         print(f"Oracle row counts verified: expenses={ec}, income={ic}, budgets={len(b)}")
 
-if __name__=="__main__": load()
+if __name__=="__main__":
+    try:
+        load()
+    except Exception as exc:
+        raise SystemExit(f"Oracle load or verification failed; inspect database state before retrying: {exc}") from exc

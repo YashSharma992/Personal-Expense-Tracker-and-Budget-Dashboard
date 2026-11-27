@@ -1,159 +1,159 @@
 income_id,income_date,source,amount,income_type
-I0001,2025-11-29,Employer,34216.63,Salary
-I0002,2025-12-18,Employer,45025.76,Salary
-I0003,2025-09-29,Employer,42186.82,Salary
-I0004,2025-12-17,Freelance Client,8413.8,Freelance
-I0005,2025-07-16,Employer,34428.52,Salary
-I0006,2025-03-18,Employer,47480.89,Salary
-I0007,2025-02-14,Employer,34524.04,Salary
-I0008,2025-05-13,Freelance Client,3088.92,Freelance
-I0009,2025-12-23,Employer,38245.42,Salary
-I0010,2025-06-05,Employer,46935.44,Salary
-I0011,2025-05-07,Employer,45088.27,Salary
-I0012,2025-05-08,Freelance Client,9981.3,Freelance
-I0013,2025-09-19,Employer,43288.78,Salary
-I0014,2025-03-16,Employer,41655.55,Salary
-I0015,2025-11-15,Employer,45884.62,Salary
-I0016,2025-08-12,Freelance Client,6983.41,Freelance
-I0017,2025-10-07,Employer,39361.84,Salary
-I0018,2025-06-12,Employer,37524.26,Salary
-I0019,2025-02-03,Employer,42787.67,Salary
-I0020,2025-06-25,Freelance Client,7277.07,Freelance
-I0021,2025-10-02,Employer,38743.54,Salary
-I0022,2025-08-16,Employer,39268.79,Salary
-I0023,2025-11-21,Employer,38560.29,Salary
-I0024,2025-08-22,Freelance Client,10008.0,Freelance
-I0025,2025-11-27,Employer,49882.8,Salary
-I0026,2025-12-13,Employer,41029.04,Salary
-I0027,2025-06-27,Employer,43066.93,Salary
-I0028,2025-01-04,Freelance Client,7137.47,Freelance
-I0029,2025-09-16,Employer,44379.26,Salary
-I0030,2025-05-02,Employer,31720.28,Salary
-I0031,2025-05-11,Employer,40486.26,Salary
-I0032,2025-08-11,Freelance Client,5182.94,Freelance
-I0033,2025-03-10,Employer,39921.46,Salary
-I0034,2025-06-24,Employer,44443.77,Salary
-I0035,2025-09-28,Employer,39423.87,Salary
-I0036,2025-07-10,Freelance Client,6880.43,Freelance
-I0037,2025-05-14,Employer,48276.32,Salary
-I0038,2025-12-21,Employer,45457.89,Salary
-I0039,2025-03-18,Employer,45637.79,Salary
-I0040,2025-06-03,Freelance Client,9267.68,Freelance
-I0041,2025-07-01,Employer,46668.84,Salary
-I0042,2025-07-31,Employer,36513.64,Salary
-I0043,2025-01-09,Employer,44246.94,Salary
-I0044,2025-02-06,Freelance Client,2739.16,Freelance
-I0045,2025-04-30,Employer,43147.86,Salary
-I0046,2025-02-07,Employer,42529.83,Salary
-I0047,2025-08-30,Employer,47765.96,Salary
-I0048,2025-08-16,Freelance Client,8144.52,Freelance
-I0049,2025-07-26,Employer,34215.59,Salary
-I0050,2025-10-12,Employer,36451.71,Salary
-I0051,2025-11-27,Employer,42521.07,Salary
-I0052,2025-03-18,Freelance Client,3151.39,Freelance
-I0053,2025-02-22,Employer,32699.85,Salary
-I0054,2025-05-13,Employer,45835.5,Salary
-I0055,2025-09-22,Employer,40682.36,Salary
-I0056,2025-04-23,Freelance Client,8004.62,Freelance
-I0057,2025-07-29,Employer,50233.25,Salary
-I0058,2025-06-06,Employer,46699.88,Salary
-I0059,2025-12-28,Employer,49095.64,Salary
-I0060,2025-03-10,Freelance Client,8363.99,Freelance
-I0061,2025-06-26,Employer,44973.73,Salary
-I0062,2025-10-02,Employer,39764.98,Salary
-I0063,2025-02-12,Employer,49097.05,Salary
-I0064,2025-11-02,Freelance Client,7358.77,Freelance
-I0065,2025-06-03,Employer,46799.86,Salary
-I0066,2025-02-21,Employer,38065.52,Salary
-I0067,2025-12-04,Employer,42510.53,Salary
-I0068,2025-09-11,Freelance Client,6155.01,Freelance
-I0069,2025-08-25,Employer,42699.19,Salary
-I0070,2025-10-12,Employer,46697.53,Salary
-I0071,2025-09-04,Employer,40095.06,Salary
-I0072,2025-05-02,Freelance Client,7265.22,Freelance
-I0073,2025-05-05,Employer,45489.55,Salary
-I0074,2025-11-12,Employer,43132.49,Salary
-I0075,2025-01-03,Employer,47358.42,Salary
-I0076,2025-11-15,Freelance Client,3131.7,Freelance
-I0077,2025-11-18,Employer,42259.05,Salary
-I0078,2025-10-21,Employer,40717.71,Salary
-I0079,2025-05-31,Employer,43130.38,Salary
-I0080,2025-10-07,Freelance Client,8158.58,Freelance
-I0081,2025-03-16,Employer,33629.49,Salary
-I0082,2025-01-25,Employer,45916.12,Salary
-I0083,2025-10-01,Employer,40385.45,Salary
-I0084,2025-08-07,Freelance Client,4360.97,Freelance
-I0085,2025-07-06,Employer,38214.52,Salary
-I0086,2025-10-05,Employer,39394.42,Salary
-I0087,2025-06-24,Employer,40529.33,Salary
-I0088,2025-01-27,Freelance Client,3994.28,Freelance
-I0089,2025-01-28,Employer,39080.12,Salary
-I0090,2025-09-22,Employer,36907.73,Salary
-I0091,2025-11-28,Employer,38449.13,Salary
-I0092,2025-05-07,Freelance Client,5041.85,Freelance
-I0093,2025-04-05,Employer,32919.55,Salary
-I0094,2025-01-18,Employer,34009.7,Salary
-I0095,2025-02-05,Employer,35972.27,Salary
-I0096,2025-04-06,Freelance Client,6651.21,Freelance
-I0097,2025-09-30,Employer,43757.64,Salary
-I0098,2025-08-04,Employer,34862.06,Salary
-I0099,2025-01-27,Employer,47613.2,Salary
-I0100,2025-03-19,Freelance Client,6634.48,Freelance
-I0101,2025-03-08,Employer,43190.66,Salary
-I0102,2025-11-08,Employer,36716.74,Salary
-I0103,2025-05-30,Employer,39440.37,Salary
-I0104,2025-10-19,Freelance Client,9131.55,Freelance
-I0105,2025-01-17,Employer,35851.69,Salary
-I0106,2025-05-17,Employer,35987.27,Salary
-I0107,2025-01-14,Employer,36322.91,Salary
-I0108,2025-08-28,Freelance Client,5376.9,Freelance
-I0109,2025-11-05,Employer,42395.17,Salary
-I0110,2025-12-23,Employer,45482.05,Salary
-I0111,2025-02-25,Employer,36480.16,Salary
-I0112,2025-10-20,Freelance Client,6741.15,Freelance
-I0113,2025-10-04,Employer,43739.55,Salary
-I0114,2025-05-12,Employer,32734.69,Salary
-I0115,2025-07-26,Employer,49421.69,Salary
-I0116,2025-06-08,Freelance Client,5321.01,Freelance
-I0117,2025-09-14,Employer,46628.57,Salary
-I0118,2025-09-14,Employer,37854.89,Salary
-I0119,2025-08-08,Employer,45516.7,Salary
-I0120,2025-07-12,Freelance Client,7513.06,Freelance
-I0121,2025-04-17,Employer,51288.75,Salary
-I0122,2025-08-13,Employer,44103.73,Salary
-I0123,2025-08-20,Employer,39735.47,Salary
-I0124,2025-05-09,Freelance Client,6999.04,Freelance
-I0125,2025-05-22,Employer,41011.35,Salary
-I0126,2025-09-03,Employer,43575.7,Salary
-I0127,2025-09-15,Employer,47413.0,Salary
-I0128,2025-11-12,Freelance Client,4565.98,Freelance
-I0129,2025-09-09,Employer,43504.09,Salary
-I0130,2025-02-24,Employer,41729.05,Salary
-I0131,2025-07-10,Employer,35197.38,Salary
-I0132,2025-01-04,Freelance Client,2352.88,Freelance
-I0133,2025-10-15,Employer,39162.27,Salary
-I0134,2025-05-17,Employer,47401.89,Salary
-I0135,2025-04-28,Employer,47442.95,Salary
-I0136,2025-06-14,Freelance Client,8595.65,Freelance
-I0137,2025-12-28,Employer,44984.62,Salary
-I0138,2025-04-08,Employer,42302.87,Salary
-I0139,2025-04-03,Employer,39126.28,Salary
-I0140,2025-06-28,Freelance Client,4554.51,Freelance
-I0141,2025-08-11,Employer,50142.02,Salary
-I0142,2025-02-07,Employer,37301.96,Salary
-I0143,2025-05-22,Employer,49495.14,Salary
-I0144,2025-01-13,Freelance Client,9321.3,Freelance
-I0145,2025-08-31,Employer,52914.31,Salary
-I0146,2025-02-21,Employer,42342.39,Salary
-I0147,2025-01-10,Employer,45828.24,Salary
-I0148,2025-11-01,Freelance Client,7131.57,Freelance
-I0149,2025-10-10,Employer,34120.71,Salary
-I0150,2025-08-14,Employer,45845.44,Salary
-I0151,2025-01-01,Employer,39636.41,Salary
-I0152,2025-04-06,Freelance Client,7364.81,Freelance
-I0153,2025-10-17,Employer,42231.42,Salary
-I0154,2025-12-17,Employer,36605.12,Salary
-I0155,2025-05-10,Employer,42028.67,Salary
-I0156,2025-12-11,Freelance Client,1597.31,Freelance
+I0001,2025-01-01,Employer,50419.7,Salary
+I0002,2025-02-01,Employer,50883.84,Salary
+I0003,2025-03-01,Employer,52797.93,Salary
+I0004,2025-04-01,Employer,53976.67,Salary
+I0005,2025-05-01,Employer,46751.58,Salary
+I0006,2025-06-01,Employer,54110.9,Salary
+I0007,2025-07-01,Employer,58249.29,Salary
+I0008,2025-08-01,Employer,50401.68,Salary
+I0009,2025-09-01,Employer,51892.65,Salary
+I0010,2025-10-01,Employer,53204.01,Salary
+I0011,2025-11-01,Employer,50514.25,Salary
+I0012,2025-12-01,Employer,58087.04,Salary
+I0013,2025-02-21,Freelance Client,534.4,Freelance
+I0014,2025-10-01,Freelance Client,386.25,Freelance
+I0015,2025-05-15,Freelance Client,124.57,Freelance
+I0016,2025-11-05,Family,2310.69,Gift
+I0017,2025-06-04,Freelance Client,100.0,Freelance
+I0018,2025-01-20,Freelance Client,246.06,Freelance
+I0019,2025-10-21,Freelance Client,405.81,Freelance
+I0020,2025-07-01,Family,930.38,Gift
+I0021,2025-03-22,Freelance Client,489.48,Freelance
+I0022,2025-05-05,Freelance Client,668.42,Freelance
+I0023,2025-10-03,Freelance Client,567.28,Freelance
+I0024,2025-01-02,Family,568.7,Gift
+I0025,2025-04-26,Freelance Client,673.52,Freelance
+I0026,2025-02-08,Freelance Client,100.0,Freelance
+I0027,2025-05-25,Freelance Client,125.96,Freelance
+I0028,2025-12-23,Family,281.95,Gift
+I0029,2025-02-28,Freelance Client,627.41,Freelance
+I0030,2025-12-09,Freelance Client,708.86,Freelance
+I0031,2025-04-22,Freelance Client,883.46,Freelance
+I0032,2025-08-30,Family,161.35,Gift
+I0033,2025-11-09,Freelance Client,315.84,Freelance
+I0034,2025-11-25,Freelance Client,1018.54,Freelance
+I0035,2025-08-16,Freelance Client,378.65,Freelance
+I0036,2025-03-17,Family,695.68,Gift
+I0037,2025-09-14,Freelance Client,184.59,Freelance
+I0038,2025-10-16,Freelance Client,136.6,Freelance
+I0039,2025-11-29,Freelance Client,411.42,Freelance
+I0040,2025-10-10,Family,929.28,Gift
+I0041,2025-06-29,Freelance Client,231.58,Freelance
+I0042,2025-08-31,Freelance Client,399.82,Freelance
+I0043,2025-08-19,Freelance Client,890.15,Freelance
+I0044,2025-03-09,Family,227.68,Gift
+I0045,2025-07-13,Freelance Client,291.13,Freelance
+I0046,2025-11-12,Freelance Client,310.98,Freelance
+I0047,2025-02-27,Freelance Client,395.5,Freelance
+I0048,2025-08-31,Family,120.82,Gift
+I0049,2025-08-29,Freelance Client,100.0,Freelance
+I0050,2025-04-29,Freelance Client,857.94,Freelance
+I0051,2025-03-27,Freelance Client,227.64,Freelance
+I0052,2025-08-23,Family,2659.56,Gift
+I0053,2025-09-29,Freelance Client,453.82,Freelance
+I0054,2025-02-27,Freelance Client,382.17,Freelance
+I0055,2025-10-04,Freelance Client,367.79,Freelance
+I0056,2025-07-20,Family,583.0,Gift
+I0057,2025-01-16,Freelance Client,517.77,Freelance
+I0058,2025-03-23,Freelance Client,445.93,Freelance
+I0059,2025-12-08,Freelance Client,722.11,Freelance
+I0060,2025-01-13,Family,496.07,Gift
+I0061,2025-06-26,Freelance Client,161.87,Freelance
+I0062,2025-06-13,Freelance Client,161.33,Freelance
+I0063,2025-09-12,Freelance Client,114.11,Freelance
+I0064,2025-05-28,Family,206.27,Gift
+I0065,2025-10-05,Freelance Client,353.85,Freelance
+I0066,2025-05-26,Freelance Client,712.49,Freelance
+I0067,2025-05-06,Freelance Client,525.71,Freelance
+I0068,2025-05-11,Family,260.53,Gift
+I0069,2025-05-01,Freelance Client,160.57,Freelance
+I0070,2025-02-14,Freelance Client,927.77,Freelance
+I0071,2025-11-23,Freelance Client,128.21,Freelance
+I0072,2025-04-18,Family,1061.24,Gift
+I0073,2025-01-07,Freelance Client,543.82,Freelance
+I0074,2025-02-07,Freelance Client,418.87,Freelance
+I0075,2025-03-04,Freelance Client,505.33,Freelance
+I0076,2025-11-25,Family,155.32,Gift
+I0077,2025-11-12,Freelance Client,608.49,Freelance
+I0078,2025-12-22,Freelance Client,732.7,Freelance
+I0079,2025-12-18,Freelance Client,559.35,Freelance
+I0080,2025-08-05,Family,333.15,Gift
+I0081,2025-09-13,Freelance Client,247.01,Freelance
+I0082,2025-06-06,Freelance Client,459.98,Freelance
+I0083,2025-03-24,Freelance Client,421.03,Freelance
+I0084,2025-05-01,Family,352.21,Gift
+I0085,2025-07-21,Freelance Client,198.05,Freelance
+I0086,2025-03-14,Freelance Client,975.42,Freelance
+I0087,2025-02-19,Freelance Client,299.62,Freelance
+I0088,2025-01-08,Family,360.76,Gift
+I0089,2025-09-07,Freelance Client,608.31,Freelance
+I0090,2025-04-08,Freelance Client,436.63,Freelance
+I0091,2025-06-06,Freelance Client,410.04,Freelance
+I0092,2025-02-26,Family,574.19,Gift
+I0093,2025-03-28,Freelance Client,382.69,Freelance
+I0094,2025-01-31,Freelance Client,124.07,Freelance
+I0095,2025-12-29,Freelance Client,127.5,Freelance
+I0096,2025-12-23,Family,404.18,Gift
+I0097,2025-04-16,Freelance Client,279.58,Freelance
+I0098,2025-11-19,Freelance Client,367.01,Freelance
+I0099,2025-11-13,Freelance Client,527.81,Freelance
+I0100,2025-10-07,Family,263.08,Gift
+I0101,2025-10-23,Freelance Client,549.55,Freelance
+I0102,2025-05-07,Freelance Client,100.0,Freelance
+I0103,2025-09-14,Freelance Client,180.46,Freelance
+I0104,2025-02-25,Family,305.48,Gift
+I0105,2025-09-30,Freelance Client,235.4,Freelance
+I0106,2025-12-27,Freelance Client,192.21,Freelance
+I0107,2025-11-09,Freelance Client,162.69,Freelance
+I0108,2025-02-23,Family,476.56,Gift
+I0109,2025-07-16,Freelance Client,170.38,Freelance
+I0110,2025-01-13,Freelance Client,200.66,Freelance
+I0111,2025-12-15,Freelance Client,218.75,Freelance
+I0112,2025-09-18,Family,395.12,Gift
+I0113,2025-03-15,Freelance Client,116.89,Freelance
+I0114,2025-05-09,Freelance Client,354.29,Freelance
+I0115,2025-12-07,Freelance Client,344.72,Freelance
+I0116,2025-09-23,Family,226.5,Gift
+I0117,2025-12-25,Freelance Client,130.59,Freelance
+I0118,2025-03-01,Freelance Client,100.0,Freelance
+I0119,2025-04-21,Freelance Client,343.09,Freelance
+I0120,2025-09-07,Family,1792.23,Gift
+I0121,2025-10-17,Freelance Client,166.2,Freelance
+I0122,2025-02-19,Freelance Client,591.5,Freelance
+I0123,2025-05-24,Freelance Client,694.85,Freelance
+I0124,2025-04-25,Family,151.16,Gift
+I0125,2025-01-14,Freelance Client,157.9,Freelance
+I0126,2025-08-28,Freelance Client,240.47,Freelance
+I0127,2025-11-05,Freelance Client,347.71,Freelance
+I0128,2025-12-23,Family,519.4,Gift
+I0129,2025-02-25,Freelance Client,161.16,Freelance
+I0130,2025-10-20,Freelance Client,353.59,Freelance
+I0131,2025-10-04,Freelance Client,414.11,Freelance
+I0132,2025-05-12,Family,100.0,Gift
+I0133,2025-07-26,Freelance Client,866.81,Freelance
+I0134,2025-06-08,Freelance Client,236.7,Freelance
+I0135,2025-09-14,Freelance Client,602.88,Freelance
+I0136,2025-09-14,Family,192.7,Gift
+I0137,2025-08-08,Freelance Client,521.74,Freelance
+I0138,2025-07-12,Freelance Client,439.79,Freelance
+I0139,2025-04-17,Freelance Client,1104.93,Freelance
+I0140,2025-08-13,Family,434.19,Gift
+I0141,2025-08-20,Freelance Client,246.07,Freelance
+I0142,2025-05-09,Freelance Client,380.33,Freelance
+I0143,2025-05-22,Freelance Client,290.46,Freelance
+I0144,2025-09-03,Family,405.39,Gift
+I0145,2025-09-15,Freelance Client,667.6,Freelance
+I0146,2025-11-12,Freelance Client,191.22,Freelance
+I0147,2025-09-09,Freelance Client,401.63,Freelance
+I0148,2025-02-24,Family,318.87,Gift
+I0149,2025-07-10,Freelance Client,136.41,Freelance
+I0150,2025-01-04,Freelance Client,102.31,Freelance
+I0151,2025-10-15,Freelance Client,228.4,Freelance
+I0152,2025-05-17,Family,666.64,Gift
+I0153,2025-04-28,Freelance Client,670.2,Freelance
+I0154,2025-06-14,Freelance Client,597.2,Freelance
+I0155,2025-12-28,Freelance Client,486.87,Freelance
+I0156,2025-04-08,Family,343.56,Gift
 I_BAD_DATE,2025-14-02,TEST_ERROR,100.0,Gift
 I_BAD_AMOUNT,2025-06-14,TEST_ERROR,-10.0,Gift

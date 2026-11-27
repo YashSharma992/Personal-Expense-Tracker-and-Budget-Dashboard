@@ -1,5 +1,6 @@
 transaction_id,transaction_date,description,merchant,amount,raw_row_number
-E00235,2025-12-11,general purchase - Local Services,Local Services,82.73,236
-E00282,2025-04-28,general purchase - General Store,General Store,106.98,283
-E00611,2025-02-18,general purchase - Local Services,Local Services,10.7,612
-E00705,2025-04-23,general purchase - Local Services,Local Services,57.2,706
+E00094,2025-06-06,general purchase - Local Services,Local Services,371.33,95
+E00188,2025-08-07,general purchase - Local Services,Local Services,120.37,189
+E00470,2025-07-22,general purchase - General Store,General Store,106.57,471
+E00611,2025-05-12,general purchase - General Store,General Store,591.89,612
+E00658,2025-05-05,general purchase - Local Services,Local Services,205.91,659

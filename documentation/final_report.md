@@ -42,11 +42,11 @@ The planned report has Financial Overview, Category and Spending Analysis, and B
 
 ## 11. Results
 
-The project generation workflow writes sample KPIs to `reports/kpis.json` and charts to `reports/charts/`. All sample findings are synthetic and should be refreshed from generated files; no Oracle or Power BI execution results are asserted here.
+The seeded synthetic run contains 1,055 valid expenses/refunds and 156 valid income rows. Calculated totals are INR 694,412.82 income, INR 682,923.71 gross expenses, INR 1,215.40 refunds, INR 681,708.31 net expenses, and INR 12,704.51 net savings. Average monthly net expenses are INR 56,809.03; the highest net expense category is Rent; annual budget utilisation is 85.43%; remaining budget is INR 117,663.76; and 34 category-month budget breaches were identified. Five valid expenses remain explicitly `Uncategorised`. These are values from the generated sample, not real household results. Four charts are in `reports/charts/`.
 
 ## 12. Insights and Recommendations
 
-`reports/insights_summary.md` contains values calculated from the current synthetic files. Recommendations should be derived only after reviewing those computed values, and should be described as sample-specific.
+For this generated sample, the project flags 34 category-month budget breaches, so a dashboard review should begin with those category/month rows. Rent is the largest net spending category, while five valid records remain uncategorised and should be reviewed before relying on category comparisons. These are prompts for inspecting the sample only; they are not recommendations for a real person's finances.
 
 ## 13. Testing
 

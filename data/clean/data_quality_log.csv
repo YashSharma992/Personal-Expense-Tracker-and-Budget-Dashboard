@@ -2,5 +2,5 @@ issue,rule_applied,rows_affected
 Invalid or incomplete expense rows,Reject when ID/description/date/positive amount/type is invalid; preserve row in rejected_records.csv,5
 Duplicate expense IDs,Keep first occurrence; reject later occurrence with duplicate reason,1
 Missing categories,Infer using documented description/merchant keyword rules; unresolved rows remain Uncategorised,22
-Uncategorised transactions,Keep valid transaction with explicit Uncategorised category and export for review,4
+Uncategorised transactions,Keep valid transaction with explicit Uncategorised category and export for review,5
 Invalid income rows,"Reject rows without ID/source, valid date, or positive amount",2

@@ -57,7 +57,7 @@ Click-by-click model, DAX, visuals, and slicer guidance: [Power BI guide](powerb
 
 ## Screenshots and results
 
-Charts are generated at `reports/charts/`. Power BI screenshots should be added after a student creates the report. The current deterministic synthetic run produced INR 5,146,850.33 income, INR 803,367.02 net expenses, INR 4,343,483.31 net savings, and 12 monthly category budget breaches. These figures describe only generated sample records; see `reports/kpis.json`, `reports/data_quality_log.csv`, and `reports/insights_summary.md` for definitions/context.
+Charts are generated at `reports/charts/`. Power BI screenshots should be added after a student creates the report. The current deterministic synthetic run produced INR 694,412.82 income, INR 681,708.31 net expenses, INR 12,704.51 net savings, and 34 monthly category budget breaches. These figures describe only generated sample records; see `reports/kpis.json`, `reports/data_quality_log.csv`, and `reports/insights_summary.md` for definitions/context.
 
 ## Testing
 
